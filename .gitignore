@@ -1,0 +1,27 @@
+# --- General ---
+.DS_Store
+.env
+*.log
+
+# --- Node / Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.next/
+frontend/build/
+
+# --- Java / Backend ---
+backend/target/
+backend/.idea/
+backend/.mvn/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+out/
+
+# --- OS files ---
+Thumbs.db
